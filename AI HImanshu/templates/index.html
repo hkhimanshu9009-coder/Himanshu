@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Himanshu | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <h2>Himanshu</h2>
+    <button id="themeToggle">🌙</button>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container hero-container">
+      <div class="hero-text">
+        <h1>Hello, I'm <span>Himanshu</span></h1>
+        <p>Student • Programmer • AI Enthusiast</p>
+        <a href="#about" class="btn">Explore More</a>
+      </div>
+
+      <div class="hero-img">
+        <img src="/static/ChatGPT Image Feb 9, 2026, 09_43_52 PM.png" alt="Profile Image">
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="about">
+    <div class="container about-container">
+      <div class="about-text">
+        <h2>About Me</h2>
+        <p>
+          I am a Class 9 student passionate about programming, AI, and modern web
+          development. I love creating clean, fast, and beautiful websites.
+        </p>
+        <p>
+          Beyond coding, I am an AI enthusiast constantly exploring the latest in large language models and machine
+          learning.
+          My journey started with curiosity, and now I thrive on building projects that bridge the gap between
+          imagination and reality.
+          I believe in continuous learning and enjoy solving complex problems with creative solutions.
+        </p>
+      </div>
+      <div class="about-img">
+        <img src="/static/ChatGPT Image Feb 10, 2026, 11_47_44 AM.png" alt="Himanshu's Profile">
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section class="skills">
+    <div class="container">
+      <h2>Skills</h2>
+      <div class="skill-box">
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>JavaScript</span>
+        <span>AI Basics</span>
+        <span>Python</span>
+      </div>
+    </div>
+  </section>
+
+
+
+  <!-- Get in Touch Section -->
+  <section id="contact" class="contact-section">
+    <div class="container">
+      <div class="contact-header">
+        <h2>📩 Get in Touch</h2>
+        <p>I'm always open to discussing new projects, creative ideas, or opportunities to be part of your visions.</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="info-card">
+            <div class="icon">📧</div>
+            <div class="details">
+              <h3>Email</h3>
+              <p>heyhkhimanshu@Gmail.com</p>
+            </div>
+          </div>
+          <div class="info-card">
+            <div class="icon">📱</div>
+            <div class="details">
+              <h3>WhatsApp</h3>
+              <p>+91 8929605880</p>
+            </div>
+          </div>
+          <div class="social-links">
+            <a href="#" class="social-btn">LinkedIn</a>
+            <a href="#" class="social-btn">GitHub</a>
+            <a href="#" class="social-btn">Twitter</a>
+          </div>
+        </div>
+
+        <div class="contact-visual">
+          <!-- Premium Animated SVG Illustration -->
+          <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" class="contact-svg">
+            <defs>
+              <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" style="stop-color:var(--primary);stop-opacity:1" />
+                <stop offset="100%" style="stop-color:#8b5cf6;stop-opacity:1" />
+              </linearGradient>
+            </defs>
+            <circle cx="100" cy="100" r="80" fill="url(#grad1)" opacity="0.1">
+              <animate attributeName="r" values="80;85;80" dur="4s" repeatCount="indefinite" />
+            </circle>
+            <path d="M50 70 L150 70 L100 110 Z" fill="none" stroke="url(#grad1)" stroke-width="4"
+              stroke-linejoin="round" />
+            <rect x="50" y="70" width="100" height="70" rx="5" fill="none" stroke="url(#grad1)" stroke-width="4" />
+            <circle cx="100" cy="100" r="10" fill="var(--accent)" opacity="0.8">
+              <animate attributeName="opacity" values="0.8;0.2;0.8" dur="2s" repeatCount="indefinite" />
+            </circle>
+            <g class="floating-icons">
+              <text x="30" y="50" font-size="20">📧</text>
+              <text x="150" y="150" font-size="20">💬</text>
+              <text x="160" y="40" font-size="20">📱</text>
+            </g>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Floating Chat Popup -->
+  <div class="chat-popup" id="chatPopup">
+    <div class="chat-container glass">
+      <div class="chat-header">
+        <div class="status-info">
+          <span class="status-dot online"></span>
+          <h3>Himanshu AI</h3>
+        </div>
+        <button class="close-chat" onclick="toggleChat()">×</button>
+      </div>
+      <div class="chat-box" id="chatBox">
+        <div class="msg ai">Hello! I'm Himanshu's AI assistant. How can I help you today?</div>
+      </div>
+      <div class="chat-input-area">
+        <input type="text" id="userInput" placeholder="Ask me anything..." />
+        <button onclick="sendMessage()" id="sendBtn">
+          <svg viewBox="0 0 24 24" width="24" height="24">
+            <path fill="currentColor" d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating Contact Toggle Button -->
+  <div class="floating-contact">
+    <button class="floating-btn" id="contactToggle" onclick="toggleChat()">
+      <span class="msg-icon">💬</span>
+      <span class="btn-text">Chat with AI</span>
+    </button>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-content">
+      <p>© 2026 Himanshu | Crafted with ❤️</p>
+      <div class="footer-links">
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/static/script.js"></script>
+  <script>
+    function toggleChat() {
+      const popup = document.getElementById('chatPopup');
+      popup.classList.toggle('active');
+    }
+  </script>
+</body>
+
+</html>
